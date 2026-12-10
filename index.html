@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokédex • Explorador Pokémon</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">PROJETO 01 · POKEAPI</p>
+    <h1>Pokédex</h1>
+    <p>Explore Pokémon, descubra seus tipos e encontre seu favorito.</p>
+  </header>
+  <main>
+    <section class="toolbar" aria-label="Busca de Pokémon">
+      <input id="search" type="search" placeholder="Buscar pelo nome ou número..." aria-label="Buscar Pokémon">
+      <button id="searchButton">Buscar</button>
+      <button id="loadButton" class="secondary">Carregar mais</button>
+    </section>
+    <p id="status" role="status">Carregando Pokémon...</p>
+    <section id="pokemonGrid" class="grid" aria-live="polite"></section>
+  </main>
+  <footer>Dados fornecidos pela <a href="https://pokeapi.co/" target="_blank" rel="noreferrer">PokéAPI</a>.</footer>
+</body>
+</html>
